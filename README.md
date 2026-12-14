@@ -1,7 +1,7 @@
 # phishing-analysis-lab
 # Phishing Email Analysis Lab
 
-Analysis of a real-world phishing email sample ("VIP Recovery" malspam 
+Analysis of a real world phishing email sample ("VIP Recovery" malspam 
 campaign) sourced from malware-traffic-analysis.net, investigated as a 
 SOC Tier 1 triage exercise.
 
